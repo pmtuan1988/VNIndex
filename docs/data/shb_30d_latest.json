@@ -242,13 +242,13 @@
       "high": 10.25,
       "low": 10.15,
       "close": 10.2,
-      "volume": 1473700
+      "volume": 2107800
     }
   ],
   "source_errors": {
     "TCBS": "Supported sources: KBS, VCI, MSN, FMP. Got: TCBS",
     "DNSE": "Supported sources: KBS, VCI, MSN, FMP. Got: DNSE"
   },
-  "updated_at": "2026-12-01T02:27:49.642654+00:00",
+  "updated_at": "2026-12-01T02:43:33.884044+00:00",
   "stale": false
 }
