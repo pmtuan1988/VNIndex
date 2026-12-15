@@ -249,7 +249,7 @@
     "TCBS": "Supported sources: KBS, VCI, MSN, FMP. Got: TCBS",
     "DNSE": "Supported sources: KBS, VCI, MSN, FMP. Got: DNSE"
   },
-  "updated_at": "2026-12-15T07:35:09.865386+00:00",
+  "updated_at": "2026-12-15T07:44:03.212141+00:00",
   "stale": true,
-  "last_error": "All sources failed: {'TCBS': 'Supported sources: KBS, VCI, MSN, FMP. Got: TCBS', 'DNSE': 'Supported sources: KBS, VCI, MSN, FMP. Got: DNSE', 'KBS': 'RetryError[<Future at 0x7f4387716c60 state=finished raised DateParseError>]', 'VCI': \"'data'\"}"
+  "last_error": "All sources failed: {'TCBS': 'Supported sources: KBS, VCI, MSN, FMP. Got: TCBS', 'DNSE': 'Supported sources: KBS, VCI, MSN, FMP. Got: DNSE', 'KBS': 'RetryError[<Future at 0x752fc6875af0 state=finished raised DateParseError>]', 'VCI': 'Failed to fetch data: 400 - Bad Request'}"
 }
