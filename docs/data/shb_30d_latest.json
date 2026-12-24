@@ -5,6 +5,14 @@
   "rows": 30,
   "data": [
     {
+      "time": "2026-11-11T07:00:00",
+      "open": 10.9,
+      "high": 11.3,
+      "low": 10.8,
+      "close": 11.15,
+      "volume": 60782000
+    },
+    {
       "time": "2026-11-12T07:00:00",
       "open": 11.15,
       "high": 11.2,
@@ -235,20 +243,12 @@
       "low": 10.3,
       "close": 10.4,
       "volume": 22160600
-    },
-    {
-      "time": "2026-12-24T07:00:00",
-      "open": 10.35,
-      "high": 10.4,
-      "low": 10.15,
-      "close": 10.3,
-      "volume": 25735300
     }
   ],
   "source_errors": {
     "TCBS": "Supported sources: KBS, VCI, MSN, FMP. Got: TCBS",
     "DNSE": "Supported sources: KBS, VCI, MSN, FMP. Got: DNSE"
   },
-  "updated_at": "2026-12-24T17:40:42.854526+00:00",
+  "updated_at": "2026-12-24T17:50:39.009382+00:00",
   "stale": false
 }
