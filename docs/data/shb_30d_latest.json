@@ -239,16 +239,16 @@
     {
       "time": "2026-12-31T07:00:00",
       "open": 9.21,
-      "high": 9.23,
+      "high": 9.28,
       "low": 9.09,
-      "close": 9.15,
-      "volume": 16991900
+      "close": 9.28,
+      "volume": 19668400
     }
   ],
   "source_errors": {
     "TCBS": "Supported sources: KBS, VCI, MSN, FMP. Got: TCBS",
     "DNSE": "Supported sources: KBS, VCI, MSN, FMP. Got: DNSE"
   },
-  "updated_at": "2026-12-31T04:16:40.130857+00:00",
+  "updated_at": "2026-12-31T04:25:38.191288+00:00",
   "stale": false
 }
